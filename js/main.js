@@ -17,10 +17,6 @@ let likedItems = {};
 const pendingLikes = new Set();
 let editingFeedback = null;
 
-localStorage.removeItem("exam-feedbacks");
-localStorage.removeItem("exam-feedback-likes");
-localStorage.removeItem("exam-api-migration-v2");
-
 function setText(element, selector, value) {
   element.querySelector(selector).textContent = value == null ? "" : value;
 }
